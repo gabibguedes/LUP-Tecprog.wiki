@@ -5,8 +5,12 @@ Para o jogo LUP a folha de estilo a ser seguida foi inspirada na do <a href = "h
  * A chave de abertura do bloco deve estar na mesma linha que a declaração do mesmo com um espaço de distancia;
  * Todo bloco, mesmo se possuir apenas uma linha, deve ter chaves;
  * As linhas devem conter até 80 caracteres;
- * Após uma qubra de linha dentro da declaração, deve-se continuar na linha de baixo com a identação seguindo o inicio da declaração.
+ * Após uma quebra de linha dentro da declaração, deve-se continuar na linha de baixo com a identação seguindo o inicio da declaração.
  * Em casos de quebra de linha, sinais de operações devem estar no final da linha anterior.
+
+`box.setX(planet->box.getCenterX() + ((planet->box.getW()/2 +`
+
+         `planet->box.getCenterY() + alturaInicial)*cos(arc)));`
 
 #### Nomes de variáveis e funções:
 Todos os nomes devem ser auto-explicativos (ou o mais significativo possível) e em inglês.
