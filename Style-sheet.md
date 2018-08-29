@@ -33,6 +33,20 @@ Para comentários deve ser utilizado /**/.
 #### Headers:
 Todos os arquivos deve conter um header com o autor e o revisor, contendo a data de criação, a data de revisão e o nome do arquivo.
 
+` /*`
+
+ `* Camera.h`
+
+ `*`
+
+ `*  Created on: 08/04/2015`
+
+ `*      Author: Vitor`
+
+ `*  reviewed by : Name `
+
+ `*/ `
+
 #### Inicialização:
 As variaveis devem ser declaradas e inicializadas o mais perto possivel de seu uso com um valor inicial e um comentário explicando o valor inicial utilizado.
 
