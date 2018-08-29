@@ -11,10 +11,18 @@ Para o jogo LUP a folha de estilo a ser seguida foi inspirada na do <a href = "h
 #### Nomes de variáveis e funções:
 Todos os nomes devem ser auto-explicativos (ou o mais significativo possível) e em inglês.
   - <b>variáveis:</b> o nome deve começar com letra minuscula, ser feito em camelCase;
+
+`maxDistance`
   - <b>constantes:</b> o nome deve estar todo em maiúsculo com underline para separar as palavras;
+
+`SRC_BULLET_H_`
   - <b>métodos:</b> o nome dos métodos deve começar com letra maiúscula seguindo o padrão de camelCase;
+
+`bool Bullet::IsDead()`
+
   - <b>classes:</b> o nome deve começar com letra maiúscula seguindo o camelCase;
 
+`EnemyJellyfish`
 #### Comentários:
 Para comentários deve ser utilizado /**/.
   - <b>variáveis:</b> o nome da variável deve ser comentado quando tiver uma função importante ou complexa no código, não sendo dispensado a utilização de um bom nome na declaração do mesmo;
