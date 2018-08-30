@@ -65,3 +65,5 @@ As variaveis devem ser declaradas e inicializadas o mais perto possivel de seu u
 #### Ponteiros:
 * Não deve haver espaço entre a variavel do ponteiro e o '.' ou a '->';
 * O '*' ou o '&' devem vir junto da variavel, sem espaço;
+
+        somaRotation = planet->somaRotation;
