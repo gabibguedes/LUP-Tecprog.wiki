@@ -6,6 +6,9 @@ Para o jogo LUP a folha de estilo a ser seguida foi inspirada na do <a href = "h
  * Todo bloco, mesmo se possuir apenas uma linha, deve ter chaves;
  * As linhas devem conter até 80 caracteres;
  * Após uma quebra de linha dentro da declaração, deve-se continuar na linha de baixo com a identação seguindo o inicio da declaração.
+ * Os operadores aritméticos devem conter um espaço antes e após serem inseridos.
+         a+b=c [comment]: # (Errado)
+         a + b = c [comment]: # (Correto)
  * Em casos de quebra de linha, sinais de operações devem estar no final da linha anterior.
 
          box.setX(planet->box.getCenterX() + ((planet->box.getW()/2 +
