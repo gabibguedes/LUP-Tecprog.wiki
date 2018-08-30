@@ -8,9 +8,8 @@ Para o jogo LUP a folha de estilo a ser seguida foi inspirada na do <a href = "h
  * Após uma quebra de linha dentro da declaração, deve-se continuar na linha de baixo com a identação seguindo o inicio da declaração.
  * Em casos de quebra de linha, sinais de operações devem estar no final da linha anterior.
 
-`box.setX(planet->box.getCenterX() + ((planet->box.getW()/2 +`
-
-         `planet->box.getCenterY() + alturaInicial)*cos(arc)));`
+         box.setX(planet->box.getCenterX() + ((planet->box.getW()/2 +
+                  planet->box.getCenterY() + alturaInicial)*cos(arc)));
 
 #### Nomes de variáveis e funções:
 Todos os nomes devem ser auto-explicativos (ou o mais significativo possível) e em inglês.
@@ -37,27 +36,31 @@ Para comentários deve ser utilizado /**/.
 #### Headers:
 Todos os arquivos deve conter um header com o autor e o revisor, contendo a data de criação, a data de revisão e o nome do arquivo.
 
-` /*`
-
- `* Camera.h`
-
- `*`
-
- `*  Created on: 08/04/2015`
-
- `*      Author: Vitor`
-
- `*  reviewed by : Name `
-
- `*/ `
+         /*
+          * Camera.h
+          *
+          *  Created on: 08/04/2015
+          *      Author: Vitor
+          *  reviewed by : Name 
+          */ 
 
 #### Inicialização:
 As variaveis devem ser declaradas e inicializadas o mais perto possivel de seu uso com um valor inicial e um comentário explicando o valor inicial utilizado.
+
+`float pi = 3,1415`
 
 #### If e Else:
 * Não deve ter espaços dentro do parentesis que indica a condição;
 * O Else deve estar na mesma linha que o fechamento de chaves do if;
 * Deve haver um espaço entre o if ou else e a abertura de parentesis e um espaço entre o fechamento de parentesis e a abertura de chaves, assim como deve haver um espaço entre o fechamento de chaves e o else;
+
+        if (chunk) {
+		   Mix_HaltMusic();
+		   Mix_FadeOutMusic(0);
+		   Mix_FreeChunk(music);
+        } else {
+		   Mix_FadeOutMusic(0);
+        }
 
 #### Ponteiros:
 * Não deve haver espaço entre a variavel do ponteiro e o '.' ou a '->';
