@@ -14,7 +14,7 @@ Para o jogo LUP a folha de estilo a ser seguida foi inspirada na do <a href = "h
  * Em casos de quebra de linha, sinais de operações devem estar no final da linha anterior.
 
          box.setX(planet->box.getCenterX() + ((planet->box.getW()/2 +
-                  planet->box.getCenterY() + alturaInicial)*cos(arc)));
+                  planet->box.getCenterY() + alturaInicial)* cos(arc)));
 
 #### Nomes de variáveis e funções:
 Todos os nomes devem ser auto-explicativos (ou o mais significativo possível) e em inglês.
@@ -42,12 +42,13 @@ Para comentários deve ser utilizado /**/.
 Todos os arquivos deve conter um header com o autor e o revisor, contendo a data de criação, a data de revisão e o nome do arquivo.
 
          /*
-          * Camera.h
-          *
-          *  Created on: 08/04/2015
-          *      Author: Vitor
-          *  reviewed by : Name 
-          */ 
+           Camera.h
+
+            Created on: 08/04/2015
+                Author: Vitor
+            Reviewed on: DD/MM/AAAA
+                Reviwer: Name
+          */
 
 #### Inicialização:
 As variaveis devem ser declaradas e inicializadas o mais perto possivel de seu uso com um valor inicial e um comentário explicando o valor inicial utilizado.
