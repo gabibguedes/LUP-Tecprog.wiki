@@ -53,7 +53,7 @@ Todos os arquivos deve conter um header com o autor e o revisor, contendo a data
 #### Inicialização:
 As variaveis devem ser declaradas e inicializadas o mais perto possivel de seu uso com um valor inicial e um comentário explicando o valor inicial utilizado.
 
-`float pi = 3,1415`
+`double PI = 3,1415`
 
 #### If e Else:
 * Não deve ter espaços dentro do parentesis que indica a condição;
