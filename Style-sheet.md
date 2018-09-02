@@ -3,19 +3,37 @@ Para o jogo LUP a folha de estilo a ser seguida foi inspirada na do <a href = "h
 #### Identação:
  * A identação do código deve seguir o padrão de tab de 4 espaços;
  * A chave de abertura do bloco deve estar na mesma linha que a declaração do mesmo com um espaço de distancia;
+
+ ```
+ if(other.Is(PLAYER))    // Errado!
+ {
+     distanceLeft = 0;
+ }
+
+ if(other.Is(PLAYER)) {  // Correto!
+     distanceLeft = 0;
+ }
+
+ ```
+
  * Todo bloco, mesmo se possuir apenas uma linha, deve ter chaves;
  * As linhas devem conter até 80 caracteres;
  * Após uma quebra de linha dentro da declaração, deve-se continuar na linha de baixo com a identação seguindo o inicio da declaração.
+ ```
+ sprite.Render(box.getX() + Camera::pos.getX(), box.getY() + Camera::pos.getY(),
+                correctedAngle);
+ ```
  * Os operadores aritméticos devem conter um espaço antes e após serem inseridos.
 ```
-         a+b=c #Errado!
-         a + b = c #Correto!
+         a+b=c     // Errado!
+         a + b = c // Correto!
 ```
  * Em casos de quebra de linha, sinais de operações devem estar no final da linha anterior.
 
+ ```
          box.setX(planet->box.getCenterX() + ((planet->box.getW()/2 +
                   planet->box.getCenterY() + alturaInicial)* cos(arc)));
-
+ ```
 #### Nomes de variáveis e funções:
 Todos os nomes devem ser auto-explicativos (ou o mais significativo possível) e em inglês.
   - <b>variáveis:</b> o nome deve começar com letra minuscula, ser feito em camelCase;
@@ -23,10 +41,10 @@ Todos os nomes devem ser auto-explicativos (ou o mais significativo possível) e
 `maxDistance`
   - <b>constantes:</b> o nome deve estar todo em maiúsculo com underline para separar as palavras;
 
-`SRC_BULLET_H_`
+`PI`
   - <b>métodos:</b> o nome dos métodos deve começar com letra maiúscula seguindo o padrão de camelCase;
 
-`bool Bullet::IsDead()`
+`IsDead()`
 
   - <b>classes:</b> o nome deve começar com letra maiúscula seguindo o camelCase;
 
@@ -52,9 +70,10 @@ Todos os arquivos deve conter um header com o autor e o revisor, contendo a data
 
 #### Inicialização:
 As variaveis devem ser declaradas e inicializadas o mais perto possivel de seu uso com um valor inicial e um comentário explicando o valor inicial utilizado.
-
-`double PI = 3,1415`
-
+```
+float rotation = angle;
+arc = rotation * PI / HALF_TURN;
+```
 #### If e Else:
 * Não deve ter espaços dentro do parentesis que indica a condição;
 * O Else deve estar na mesma linha que o fechamento de chaves do if;
@@ -71,5 +90,6 @@ As variaveis devem ser declaradas e inicializadas o mais perto possivel de seu u
 #### Ponteiros:
 * Não deve haver espaço entre a variavel do ponteiro e o '.' ou a '->';
 * O '*' ou o '&' devem vir junto da variavel, sem espaço;
-
-        somaRotation = planet->somaRotation;
+```
+somaRotation = planet->somaRotation;
+```
