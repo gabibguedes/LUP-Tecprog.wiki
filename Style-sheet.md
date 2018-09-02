@@ -21,7 +21,7 @@ Para o jogo LUP a folha de estilo a ser seguida foi inspirada na do <a href = "h
  * Após uma quebra de linha dentro da declaração, deve-se continuar na linha de baixo com a identação seguindo o inicio da declaração.
  ```
  sprite.Render(box.getX() + Camera::pos.getX(), box.getY() + Camera::pos.getY(),
-                correctedAngle);
+               correctedAngle);
  ```
  * Os operadores aritméticos devem conter um espaço antes e após serem inseridos.
 ```
