@@ -32,7 +32,7 @@ Todos os nomes devem ser auto-explicativos (ou o mais significativo possível) e
 
 `EnemyJellyfish`
 #### Comentários:
-Para comentários deve ser utilizado /**/.
+Os comentários devem ser feitos em inglês utilizado /**/.
   - <b>variáveis:</b> o nome da variável deve ser comentado quando tiver uma função importante ou complexa no código, não sendo dispensado a utilização de um bom nome na declaração do mesmo;
   - <b>variáveis globais:</b> deve ter um comentário com a explicação do porque a variável é global;
   - <b>métodos:</b> dever ser feito, antes de cada função, um comentário descrevendo o que a função faz e como usá-la, caso seja muito obvio, o comentário pode ser dispensado.
