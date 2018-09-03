@@ -49,6 +49,10 @@ Todos os nomes devem ser auto-explicativos (ou o mais significativo possível) e
   - <b>classes:</b> o nome deve começar com letra maiúscula seguindo o camelCase;
 
 `EnemyJellyfish`
+
+- <b>arquivos:</b> o nome deve ser o mesmo da classe;  
+
+`EnemyJellyfish.cpp`
 #### Comentários:
 Os comentários devem ser feitos em inglês utilizado /**/.
   - <b>variáveis:</b> o nome da variável deve ser comentado quando tiver uma função importante ou complexa no código, não sendo dispensado a utilização de um bom nome na declaração do mesmo;
