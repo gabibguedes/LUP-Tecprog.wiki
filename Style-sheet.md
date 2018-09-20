@@ -61,16 +61,12 @@ Os comentários devem ser feitos em inglês utilizado /**/.
   - <b>implementação:</b> deve ser feito um comentário caso algo no código da função seja muito complexo;
 
 #### Headers:
-Todos os arquivos deve conter um header com o autor e o revisor, contendo a data de criação, a data de revisão e o nome do arquivo.
+Todos os arquivos deve conter um header com o nome do arquivo e seu propósito, como o exemplo abaixo:
 
-         /*
-           Camera.h
-
-            Created on: 08/04/2015
-                Author: Vitor
-            Reviewed on: DD/MM/AAAA
-                Reviwer: Name
-          */
+        /*********************************************************
+           * File: Energy.h
+           * Purpose: "Energy" class declaration
+        *********************************************************/
 
 #### Inicialização:
 As variaveis devem ser declaradas e inicializadas o mais perto possivel de seu uso com um valor inicial e um comentário explicando o valor inicial utilizado.
