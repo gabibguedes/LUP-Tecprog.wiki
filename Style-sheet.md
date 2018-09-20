@@ -58,6 +58,7 @@ Os comentários devem ser feitos em inglês utilizado /**/.
   - <b>variáveis:</b> o nome da variável deve ser comentado quando tiver uma função importante ou complexa no código, não sendo dispensado a utilização de um bom nome na declaração do mesmo;
   - <b>variáveis globais:</b> deve ter um comentário com a explicação do porque a variável é global;
   - <b>métodos:</b> dever ser feito, antes de cada função, um comentário descrevendo o que a função faz e como usá-la, caso seja muito obvio, o comentário pode ser dispensado.
+  - <b>classes:</b> deve ser feito um comentário explicando o propósito da classe no arquivo .h, sendo dispensavel caso seja autoexplicativo pelo nome.
   - <b>implementação:</b> deve ser feito um comentário caso algo no código da função seja muito complexo;
 
 #### Headers:
